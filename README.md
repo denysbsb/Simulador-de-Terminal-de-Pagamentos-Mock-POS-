@@ -1,0 +1,1 @@
+# Simulador-de-Terminal-de-Pagamentos-Mock-POS-
