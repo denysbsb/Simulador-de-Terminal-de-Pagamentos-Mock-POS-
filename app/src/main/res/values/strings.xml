@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Mock Pos</string>
+    <string name="enter_purchase_value">Digite o valor da transaçào:</string>
+    <string name="credit">Crédito</string>
+    <string name="debit">Débito</string>
+    <string name="make_payment">Realizar Pagamento</string>
+    <string name="processing">Processando...</string>
+    <string name="approve">Aprovado</string>
+    <string name="refuse">Recusado</string>
+    <string name="id">ID: %1$s</string>
+    <string name="method">Método: %1$s</string>
+    <string name="value">Valor: R$ %1$s</string>
+    <string name="close_sale">Iniciar Nova Venda</string>
+    <string name="value_placeholder">Valor (R$00,00)</string>
+</resources>
