@@ -1,5 +1,6 @@
 # Simulador de Terminal de Pagamentos (Mock POS)
 como solicitado no documento:
+
 https://docs.google.com/document/d/10pa-qtrhJwWh_3khWM0C_dLWY1j4RQXyw3tbB5ibPLI/edit?tab=t.0#heading=h.zgva7kwgi68n
 
 ### Arquitetura
