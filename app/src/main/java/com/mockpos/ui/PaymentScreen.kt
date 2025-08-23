@@ -45,7 +45,7 @@ fun PaymentScreen(viewModel: PaymentViewModel = viewModel()) {
         Scaffold(
             topBar = {
                 TopAppBar(
-                    title = { Text(BuildConfig.TITULO) },
+                    title = { Text(BuildConfig.TITLE) },
                     colors = TopAppBarDefaults.topAppBarColors(
                         containerColor = colorResource(R.color.principal),
                         titleContentColor = Color.White

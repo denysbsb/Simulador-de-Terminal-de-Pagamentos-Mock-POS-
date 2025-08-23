@@ -14,7 +14,7 @@ android {
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
-        buildConfigField("String", "TITULO", "MOCKPOS")
+        buildConfigField("String", "TITLE", "MOCKPOS")
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
@@ -34,13 +34,13 @@ android {
             dimension = "brand"
             applicationIdSuffix = ".clientA"
             manifestPlaceholders["appName"] = "Client A"
-            buildConfigField("String","TITULO","\"Mock POS Client A\"")
+            buildConfigField("String","TITLE","\"Mock POS Client A\"")
         }
         create("clientB") {
             dimension = "brand"
             applicationIdSuffix = ".clientB"
             manifestPlaceholders["appName"] = "Client B"
-            buildConfigField("String","TITULO","\"Mock POS Client B\"")
+            buildConfigField("String","TITLE","\"Mock POS Client B\"")
         }
     }
 
